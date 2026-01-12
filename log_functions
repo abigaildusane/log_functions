@@ -1,0 +1,24 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Create x values (x must be > 0 for log functions)
+x = np.linspace(0.1, 10, 400)
+
+# Log functions
+y_ln = np.log(x)        # Natural log
+y_log10 = np.log10(x)  # Base-10 log
+y_log2 = np.log2(x)    # Base-2 log
+
+# Plot
+plt.figure()
+plt.plot(x, y_ln, label="y = ln(x)")
+plt.plot(x, y_log10, label="y = log10(x)")
+plt.plot(x, y_log2, label="y = log2(x)")
+
+plt.xlabel("x")
+plt.ylabel("y")
+plt.title("Logarithmic Functions")
+plt.legend()
+plt.grid(True)
+
+plt.show()
